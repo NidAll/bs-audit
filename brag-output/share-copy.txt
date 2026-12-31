@@ -1,0 +1,3 @@
+Every claim looks solid from a distance. bs-audit is an agent skill that walks up to it with a pin: it logs each claim with its source, hunts for contradictions, scores what it finds and then argues the other side.
+
+npx skills add NidAll/bs-audit

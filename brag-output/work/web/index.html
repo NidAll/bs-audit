@@ -1,0 +1,22 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>bs-audit film</title>
+<style>
+@font-face{font-family:Anybody;src:url(fonts/anybody.woff2);font-weight:100 900;font-stretch:50% 150%}
+@font-face{font-family:Mono;src:url(fonts/martian.woff2);font-weight:100 800;font-stretch:75% 112.5%}
+@font-face{font-family:UI;src:url(fonts/instrument.woff2);font-weight:400 700;font-stretch:75% 100%}
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1c1b19;--muted:#6b6860;--line:#e3e0d8;--red:#c8141e;--holds:#2f7d4f;--inflated:#b7791f;--unsupported:#8a6d3b;--misleading:#c0562f;--false:#a32020}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg)}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;background:var(--bg);color:var(--ink)}
+.sc{position:absolute;inset:0;overflow:hidden;display:none}
+.cam{position:absolute;left:0;top:0;transform-origin:0 0}
+.abs,.air{position:absolute;left:0;top:0}
+.air{font-family:Anybody;line-height:1.02;white-space:nowrap;letter-spacing:-.012em;transform-origin:0 0}
+.air .ln{display:block}
+.mono{font-family:Mono;font-stretch:87%;letter-spacing:-.02em}
+.step{position:absolute;left:92px;top:58px;font:500 28px Mono;font-stretch:87%;color:var(--ink);white-space:nowrap}
+.step b{font-weight:500;color:var(--muted);margin-right:18px}
+img{display:block}
+canvas{position:absolute;left:0;top:0}
+#fx{z-index:50}
+.plac{position:absolute;background:#fff;color:var(--ink);box-shadow:0 2px 3px rgba(0,0,0,.18),0 14px 30px rgba(0,0,0,.22);white-space:nowrap}
+</style></head><body><div id="stage"></div><script src="film.js"></script></body></html>

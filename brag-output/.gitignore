@@ -1,0 +1,13 @@
+# Heavy intermediates: generated plates, clips, rendered frames, bounced audio
+work/*
+!work/web/
+work/web/*
+!work/web/index.html
+!work/web/film.js
+!work/audio/
+work/audio/*
+!work/audio/score.py
+!work/render.js
+!work/encode.py
+!work/blur.json
+!work/blur_hi.json
